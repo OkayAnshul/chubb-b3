@@ -1,0 +1,1 @@
+minimal-balance=10000
